@@ -1,6 +1,6 @@
 [package]
 name = "axios-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Axios-style HTTP client for Rust - instance defaults, method helpers, query params serialization, JSON bodies, interceptors, response/error shapes and a zero-dependency HTTP/1.1 transport on std::net"
 license = "MIT OR Apache-2.0"
